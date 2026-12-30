@@ -13,5 +13,5 @@ window.PORTFOLIO = {
 
   // Forklift demo: paste the ID from an unlisted YouTube link (youtu.be/THIS_PART).
   // Or leave this empty and upload videos/forklift-demo.mp4
-  forkliftYouTubeId: ""
+  forkliftYouTubeId: "V5DGcDjn-8E"
 };
