@@ -13,6 +13,15 @@
 <p class="note">Positive means less delay. The sensor controller helped in medium and heavy traffic. In light traffic, long natural gaps ended greens too early, so fixed timing performed more efficiently and makes a sensible fallback.</p>
 <div class="scroll"><table><caption>Green time limits</caption><thead><tr><th scope="col">Movement</th><th scope="col">Sensor minimum</th><th scope="col">Sensor maximum</th><th scope="col">Fixed timer</th></tr></thead><tbody><tr><th scope="row">Left turn</th><td>7 s</td><td>16 s</td><td>10 s</td></tr><tr><th scope="row">Through and right</th><td>15 s</td><td>45 s</td><td>30 s</td></tr></tbody></table></div>
 <figure data-photo="images/traffic-model.png" hidden><img alt="Simulink model of the sensor-based controller"><figcaption>Simulink model of the sensor-based controller</figcaption></figure>
+<h3>Stateflow diagrams</h3>
+<figure>
+  <a href="images/traffic-smart.png"><img src="images/traffic-smart.png" alt="Stateflow diagram of the smart traffic controller"></a>
+  <figcaption>Smart system: green times adjust with sensor input</figcaption>
+</figure>
+<figure>
+  <a href="images/traffic-standard.png"><img src="images/traffic-standard.png" alt="Stateflow diagram of the fixed-time traffic controller"></a>
+  <figcaption>Standard system: fixed green times</figcaption>
+</figure>
 <ul class="files"><li data-file="docs/traffic-light-presentation.pdf" hidden><a href="docs/traffic-light-presentation.pdf">Presentation (PDF)</a></li></ul></div></article><p class="pager"><a href="forklift.html">Previous: Smartphone-controlled forklift</a><a href="pool-plc.html">Next: PLC swimming pool system</a></p></main>
 <footer id="contact"><p>Contact me at <a href="mailto:gabriel.paddock@yahoo.com">gabriel.paddock@yahoo.com</a></p></footer>
 <script src="config.js"></script><script src="script.js"></script></body></html>
