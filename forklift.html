@@ -10,14 +10,15 @@
 <p class="role" data-role="forklift" hidden><strong>My part:</strong> <span>I dissassbmled the toy forklift, rewired/soldered new components onto driver boards and the ESP32, wrote and uploaded code for smartphone control onto the ESP32, and worked the demo</span></p>
 <div id="video" class="video"><p>Demo video coming soon.</p></div>
 <figure data-photo="images/forklift.jpg" hidden><img alt="The finished forklift"><figcaption>The finished forklift</figcaption></figure>
-<h3>Problems we ran into</h3>
+<h3>Problems we ran into:</h3>
 <dl>
 <dt>The controller accepted one input at a time</dt><dd>In Dabble's digital mode we could not drive and steer together, so we switched to joystick mode.</dd>
 <dt>Steering sometimes dropped while the drive motor kept running</dt><dd>A 750 ms timer interrupt now cuts drive and steering commands, which limits how far an error can carry the forklift.</dd>
 <dt>The lift could strip its own gears</dt><dd>Lift power is limited to 45%, and travel is capped at 20 seconds up and 18 seconds down.</dd>
 <dt>Sensor readings were inconsistent</dt><dd>We built our own pallets that were easier to detect, and removed the second automatic lift planned for after drop-off.</dd>
 </dl>
-<p>Next, we would like to add a Raspberry Pi and camera that read QR codes on pallets and update a warehouse inventory. We tried it, but could not get the software working in time.</p>
+<h3>Future plans:</h3>
+<p>We hope to add a Raspberry Pi and camera to our forklift, with the purpose of scanning QR codes on pallets and updating an online warehouse inventory automatically.</p>
 <ul class="files"><li data-file="docs/forklift-presentation.pdf" hidden><a href="docs/forklift-presentation.pdf">Project presentation (PDF)</a></li></ul></div></article><p class="pager"><a href="ev-charging.html">Previous: EV charging station siting and design</a><a href="traffic-light.html">Next: Smart traffic light system</a></p></main>
 <footer id="contact"><p>Contact me at <a href="mailto:gabriel.paddock@yahoo.com">gabriel.paddock@yahoo.com</a></p></footer>
 <script src="config.js"></script><script src="script.js"></script></body></html>
